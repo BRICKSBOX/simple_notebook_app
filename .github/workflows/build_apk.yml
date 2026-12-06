@@ -17,13 +17,10 @@ jobs:
         with:
           flutter-version: "3.27.3"
 
-      - name: Generate full flutter project structure
-        run: flutter create .
-
       - name: Flutter pub get
         run: flutter pub get
 
-      - name: Build APK with extra logging!
+      - name: Build APK
         run: flutter build apk --release --verbose
 
       - name: Upload APK Artifact
