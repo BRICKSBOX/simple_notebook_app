@@ -17,6 +17,9 @@ jobs:
         with:
           flutter-version: "3.27.3"
 
+      - name: Generate full flutter project structure
+        run: flutter create .
+
       - name: Flutter pub get
         run: flutter pub get
 
